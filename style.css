@@ -81,7 +81,13 @@ h1 { margin: 0; font-size: 2rem; }
 }
 .project img { width: 100%; aspect-ratio: 2 / 1; object-fit: contain; background: #fff; padding: 8px; display: block; }
 .project h3 { margin: 0; font-size: 1.05rem; }
+.project img.photo { object-fit: cover; padding: 0; }
 .project-body { padding: 12px 12px; }
+.project.wide { grid-column: 1 / -1; }
+@media (min-width: 721px) {
+  .project.wide { display: grid; grid-template-columns: 1fr 1fr; }
+  .project.wide img { height: 100%; aspect-ratio: auto; min-height: 240px; }
+}
 .tags { color: var(--muted); font-size: 0.95rem; margin: 8px 0; }
 .proj-links a { margin-right: 12px; }
 
