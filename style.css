@@ -79,7 +79,8 @@ h1 { margin: 0; font-size: 2rem; }
   overflow: hidden;
   background: rgba(255,255,255,0.02);
 }
-.project img { width: 100%; height: 160px; object-fit: cover; display: block; }
+.project img { width: 100%; aspect-ratio: 2 / 1; object-fit: contain; background: #fff; padding: 8px; display: block; }
+.project h3 { margin: 0; font-size: 1.05rem; }
 .project-body { padding: 12px 12px; }
 .tags { color: var(--muted); font-size: 0.95rem; margin: 8px 0; }
 .proj-links a { margin-right: 12px; }

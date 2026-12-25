@@ -28,9 +28,8 @@
     <nav class="nav">
       <a href="#experience">Experience</a>
       <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
       <a href="#student-team">Student Teams and Leadership</a>
-
-      <!-- <a href="#projects">Projects</a> -->
       <a href="#skills">Skills</a>
       <a href="#photos">Photos</a>
     </nav>
@@ -74,12 +73,12 @@
 
       <div class="item">
         <div class="item-head">
-          <h3>Launch Engineer Intern - Rocket Factory Augsburg</h3>
+          <h3>Engineer Intern — Rocket Factory Augsburg</h3>
           <span class="meta">Augsburg, Germany · July 2024 - Nov 2024</span>
         </div>
         <ul>
           <li>Software Engineering: designed and implemented flight safety analysis tools in Python to visualize 
-            the launcher trajectory and the stage' impact points and dispersion areas; implementing an automated 
+            the launcher trajectory and the stages' impact points and dispersion areas; implementing an automated 
             pipeline from GNC outputs to flight safety simulations to establish the flight termination gate.</li>
           <li>Launch Operations: project management, CONOPS, safety and operations reviews; technical 
             documentation for the launch license of the RFA ONE small-lift rocket.</li>
@@ -112,6 +111,60 @@
           <li>Final grade 99%, honours school, top 2%.</li>
           <li>Founder of the university’s rocketry team (PoliTo Rocket Team).</li>
         </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="card">
+      <h2>Projects</h2>
+
+      <div class="grid">
+        <article class="project">
+          <img src="assets/projects/lunar-lander.png" alt="Mean reward against wind strength for agents trained in calm and in wind" loading="lazy">
+          <div class="project-body">
+            <h3>Reinforcement Learning in Wind</h3>
+            <p>Trained 30 deep Q-learning agents to land a simulated spacecraft, then tested them in wind. The best type trained in calm scores 240 without wind and 41 in the strongest wind.</p>
+            <p class="tags">Python, Machine Learning, Control</p>
+            <p class="proj-links">
+              <a href="https://github.com/fabioski01/lunar_lander_rl">Code and results</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project">
+          <img src="assets/projects/orbit-fit.png" alt="Ground track of the Galileo 31 satellite on a world map" loading="lazy">
+          <div class="project-body">
+            <h3>Satellite Orbit Propagation and Fitting</h3>
+            <p>Wrote the integrators and force models from scratch for a Galileo satellite. Fitting the starting state cuts the average position error over one day from 17.2 km to 0.23 km.</p>
+            <p class="tags">Python, Numerical Methods, Optimization</p>
+            <p class="proj-links">
+              <a href="https://github.com/fabioski01/practical-astrodynamics-2025">Code and results</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project">
+          <img src="assets/projects/design-optimization.png" alt="Altitude and velocity of the optimized launch vehicle during ascent" loading="lazy">
+          <div class="project-body">
+            <h3>Launch Vehicle Design Optimization</h3>
+            <p>Optimizes the structure and the trajectory of a launch vehicle together, to find the lightest design for a 7 t payload. The models are compared with flight data. Made with Jan Canet.</p>
+            <p class="tags">MATLAB, Optimization, Structures</p>
+            <p class="proj-links">
+              <a href="https://github.com/fabioski01/rocket-optimizer">Code and results</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project">
+          <img src="assets/projects/integrators.png" alt="Position error against number of force evaluations for six integrators" loading="lazy">
+          <div class="project-body">
+            <h3>Interplanetary Trajectory Simulation</h3>
+            <p>Compared six numerical integrators on orbits around the moons of Jupiter, and computed the course corrections for a transfer from Earth to Venus.</p>
+            <p class="tags">Python, TudatPy, Simulation</p>
+            <p class="proj-links">
+              <a href="https://github.com/fabioski01/numerical-astrodynamics-2024">Code and results</a>
+            </p>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -155,44 +208,13 @@
       </div>
     </section>
 
-    <!-- <section id="projects" class="card">
-      <h2>Projects</h2>
-
-      <div class="grid">
-        <article class="project">
-          <img src="assets/project1.jpg" alt="Project 1 screenshot/photo">
-          <div class="project-body">
-            <h3>Cavour Rocket</h3>
-            <p>Designed, built, tested, and launched a reusable rocket, while building a team from scratch.</p>
-            <p class="tags">Systems Engineering, Structures, Avionics, Propulsion</p>
-            <p class="proj-links">
-              <a href="https://github.com/yourusername/project">Code</a>
-              <a href="https://www.politorocketteam.it/projects/Cavour">Website</a>
-            </p>
-          </div>
-        </article>
-
-        <article class="project">
-          <img src="assets/project2.jpg" alt="Project 2 screenshot/photo">
-          <div class="project-body">
-            <h3>GEOINT Hackaton</h3>
-            <p>Project for detection and analysis of military activity using satellite imagery and machine learning.</p>
-            <p class="tags">Python, Machine Learning</p>
-            <p class="proj-links">
-              <a href="https://github.com/fabioski01/GEOINT">Code</a>
-            </p>
-          </div>
-        </article>
-      </div>
-    </section> -->
-
     <section id="skills" class="card">
       <h2>Skills</h2>
       <div class="skills">
         <div>
           <h3>Control & Autonomous Systems</h3>
           <ul>
-            <li>Control theory and guidance</li>
+            <li>Control theory</li>
             <li>Signal processing</li>
             <li>Autonomous systems</li>
             <li>Sensor fusion and estimation</li>
@@ -209,7 +231,6 @@
             <li>Astrodynamics</li>
             <li>Systems Engineering</li>
             <li>Materials and Thermal Management</li>
-            <li>Controls-GNC</li>
           </ul>
         </div>
         <div>
@@ -220,7 +241,7 @@
             <li>Git/Gitlab/Github</li>
             <li>HPC workflows, parallel computing</li>
             <li>Linux/Unix/Bash/Shell</li>
-            <li>Machine learning and data analysis</li>
+            <li>Machine learning, optimization and data analysis</li>
           </ul>
         </div>
         <div>
@@ -237,7 +258,7 @@
             <ul>
                 <li>Electrical (wiring, systems, switches)</li>
                 <li>Carpentry and masonry (basic)</li>
-                <li>Mechanical (Cars, rockets)</li>
+                <li>Mechanical (cars, rockets)</li>
                 <li>3D printing</li>
                 <li>Electronic (boards and home networks)</li>
                 <li>Chemistry (basic lab experience, solid rocket engine management)</li>
@@ -249,7 +270,7 @@
                 <li>CAD: SolidWorks, AutoCAD</li>
                 <li>FEM/CFD: ANSYS, OpenFOAM, ANSA, Abaqus</li>
                 <li>Thermal Analysis: ESATAN-TMS</li>
-                <li>Astrodynamics/Rockets: SaVoir, ASTOS, STK</li> 
+                <li>Astrodynamics: SaVoir, ASTOS, STK</li> 
             </ul>
         </div>
         <div>
